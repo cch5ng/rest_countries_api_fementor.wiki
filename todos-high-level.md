@@ -1,15 +1,15 @@
-* routes
+- [ ] (done - basic) routes
 
-* styles (global vs component)
+- [ ] styles (global vs component)
 
-* break down components
+- [ ] break down components
 
-* building
+- [ ] building
 
    * home view
 
    * detail view
 
-* styling
+- [ ] styling
 
    * verify light vs dark mode views
