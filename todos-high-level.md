@@ -12,6 +12,8 @@
 
    * home view
 
+      * would like to try out a lazy loader since a lot of images should get retrieved
+
    * detail view
 
 - [ ] styling
