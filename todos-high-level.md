@@ -4,6 +4,10 @@
 
 - [ ] styles (global vs component)
 
+   * https://create-react-app.dev/docs/adding-a-css-modules-stylesheet/
+
+   * https://create-react-app.dev/docs/adding-a-sass-stylesheet/
+
 - [ ] building
 
    * home view
