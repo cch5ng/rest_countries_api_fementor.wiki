@@ -1,4 +1,4 @@
-- [ ] (done - basic) routes
+- [X] (done - basic) routes
 
 - [ ] styles (global vs component)
 
