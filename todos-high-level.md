@@ -1,8 +1,8 @@
 - [X] (done - basic) routes
 
-- [ ] styles (global vs component)
-
 - [ ] break down components
+
+- [ ] styles (global vs component)
 
 - [ ] building
 
